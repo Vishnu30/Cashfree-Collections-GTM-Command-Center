@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cashfree Collections · GTM Command Center (Concept)</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="app-header-inner">
+      <div class="brand">
+        <div class="brand-mark">
+          <span class="brand-initial">C</span>
+        </div>
+        <div class="brand-copy">
+          <h1>Cashfree Collections · GTM Command Center</h1>
+          <p>Concept microsite to demonstrate Product Marketing thinking for the Collections suite.</p>
+        </div>
+      </div>
+      <nav class="top-nav" aria-label="Primary">
+        <button class="nav-pill active" data-tab="personas">Personas</button>
+        <button class="nav-pill" data-tab="usecases">Use cases</button>
+        <button class="nav-pill" data-tab="segments">Segments</button>
+        <button class="nav-pill" data-tab="gtm">GTM Plays</button>
+        <button class="nav-pill" data-tab="adoption">Adoption &amp; Retention</button>
+        <button class="nav-pill" data-tab="roi">ROI Simulator</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <!-- Personas -->
+    <section id="tab-personas" class="tab-section">
+      <header class="section-header">
+        <h2>Who we sell Collections to · and what they actually care about</h2>
+        <p>Persona → pain → message → product fit. This is the backbone for GTM, content, and sales enablement.</p>
+      </header>
+      <div class="layout-grid">
+        <aside class="panel panel-input">
+          <h3 class="panel-title">Choose a persona</h3>
+          <p class="panel-sub">Each persona updates the right-hand view with pains, triggers, objections, and messaging.</p>
+          <div id="persona-list" class="chip-column"></div>
+        </aside>
+        <section class="panel panel-output">
+          <div id="persona-detail" class="detail-root">
+            <!-- Filled by JS -->
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Use cases -->
+    <section id="tab-usecases" class="tab-section hidden">
+      <header class="section-header">
+        <h2>Collections use cases · mapped to product stories</h2>
+        <p>Cashfree is horizontal; Collections has to be sold through sharp, verticalised stories.</p>
+      </header>
+      <div class="layout-grid">
+        <aside class="panel panel-input">
+          <h3 class="panel-title">Filter by motion</h3>
+          <div class="chip-row" id="usecase-filter-row">
+            <button class="chip-toggle active" data-kind="all">All</button>
+            <button class="chip-toggle" data-kind="recurring">Recurring / EMI</button>
+            <button class="chip-toggle" data-kind="invoice">B2B invoices</button>
+            <button class="chip-toggle" data-kind="fees">Fees &amp; education</button>
+            <button class="chip-toggle" data-kind="cod">Logistics / COD</button>
+          </div>
+          <p class="microcopy">Click a card on the right to see how I would narrate the before/after and link it to Collections.</p>
+        </aside>
+        <section class="panel panel-output">
+          <div id="usecase-grid" class="card-grid"></div>
+          <div id="usecase-detail" class="detail-root soft"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Segments -->
+    <section id="tab-segments" class="tab-section hidden">
+      <header class="section-header">
+        <h2>Where Collections should win first · segment and ICP thinking</h2>
+        <p>Not all segments are equal. This view frames opportunity size, urgency, and GTM priority.</p>
+      </header>
+      <div class="layout-grid">
+        <aside class="panel panel-input">
+          <h3 class="panel-title">Target segments</h3>
+          <div id="segment-list" class="chip-column"></div>
+        </aside>
+        <section class="panel panel-output">
+          <div id="segment-detail" class="detail-root">
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- GTM Plays -->
+    <section id="tab-gtm" class="tab-section hidden">
+      <header class="section-header">
+        <h2>GTM plays · how I would take Collections to market</h2>
+        <p>Channel mix, motions, and assets mapped to the funnel. Built around the personas and segments above.</p>
+      </header>
+      <div class="layout-grid">
+        <aside class="panel panel-input">
+          <h3 class="panel-title">Choose funnel stage</h3>
+          <div class="chip-column" id="gtm-stage-list">
+            <button class="chip-toggle active" data-stage="awareness">Awareness</button>
+            <button class="chip-toggle" data-stage="consideration">Consideration</button>
+            <button class="chip-toggle" data-stage="conversion">Conversion</button>
+            <button class="chip-toggle" data-stage="expansion">Expansion / Retention</button>
+          </div>
+          <p class="microcopy">Shows how I’d combine channels, content, and sales enablement for each stage.</p>
+        </aside>
+        <section class="panel panel-output">
+          <div id="gtm-detail" class="detail-root"></div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Adoption & Retention -->
+    <section id="tab-adoption" class="tab-section hidden">
+      <header class="section-header">
+        <h2>Adoption &amp; retention · day 0 to month 3</h2>
+        <p>Product marketing doesn’t stop at the launch email. This is how I’d think about activation, stickiness, and expansion.</p>
+      </header>
+      <div class="layout-grid">
+        <section class="panel panel-output full-width">
+          <div class="adoption-grid">
+            <article class="adoption-card">
+              <h3>Day 0–7 · First-value moment</h3>
+              <ul class="bullets">
+                <li>Guided setup that gets them to send <strong>first 10 payment links</strong> or <strong>first NACH mandate</strong> in under 24 hours.</li>
+                <li>In-product checklist + progress bar tied to key Collections features (links, autopay, reminders).</li>
+                <li>Triggered email / WhatsApp: &ldquo;You collected ₹X already — here’s how to 3× it.&rdquo;</li>
+              </ul>
+            </article>
+            <article class="adoption-card">
+              <h3>Week 2–4 · Habit &amp; workflow fit</h3>
+              <ul class="bullets">
+                <li>Usage-based nudges: &ldquo;Teams like you reduce DSO by 18% when they switch on auto-reminders.&rdquo;</li>
+                <li>Finance + ops webinar: &ldquo;Designing a modern collections stack with Cashfree.&rdquo;</li>
+                <li>Dashboard banner: promote <strong>missed feature</strong> based on their pattern (e.g., no UPI AutoPay yet).</li>
+              </ul>
+            </article>
+            <article class="adoption-card">
+              <h3>Month 2–3 · Expansion &amp; risk</h3>
+              <ul class="bullets">
+                <li>Simple adoption scorecard (green / amber / red) combining volume, feature depth, and failed payment rate.</li>
+                <li>Playbook for CSMs: what to pitch to each bucket (e.g., EMI, subscription, bulk payout add-ons).</li>
+                <li>Quarterly business review template anchored on <strong>money recovered, time saved</strong>, not features shipped.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- ROI Simulator -->
+    <section id="tab-roi" class="tab-section hidden">
+      <header class="section-header">
+        <h2>ROI simulator · how I’d narrate business value for Collections</h2>
+        <p>A simple directional model to help a CFO / founder feel the impact on cashflow and team cost.</p>
+      </header>
+      <div class="layout-grid">
+        <section class="panel panel-input">
+          <h3 class="panel-title">Assumptions (editable)</h3>
+          <div class="control-block">
+            <label class="field-label" for="roi-volume">Monthly invoices / EMIs</label>
+            <input id="roi-volume" type="number" min="100" value="5000" />
+          </div>
+          <div class="control-block">
+            <label class="field-label" for="roi-ticket">Average ticket size (₹)</label>
+            <input id="roi-ticket" type="number" min="100" value="2500" />
+          </div>
+          <div class="control-block">
+            <label class="field-label" for="roi-fail-current">Current payment failure / delay rate (%)</label>
+            <input id="roi-fail-current" type="number" min="0" max="80" value="18" />
+          </div>
+          <div class="control-block">
+            <label class="field-label" for="roi-fail-new">With Cashfree Collections (target failure rate %)</label>
+            <input id="roi-fail-new" type="number" min="0" max="80" value="10" />
+          </div>
+          <div class="control-block">
+            <label class="field-label" for="roi-cost-agent">Monthly cost per collections agent (₹)</label>
+            <input id="roi-cost-agent" type="number" min="10000" value="40000" />
+          </div>
+          <div class="control-block">
+            <label class="field-label" for="roi-agent-count">Headcount fully focused on manual collections</label>
+            <input id="roi-agent-count" type="number" min="1" value="6" />
+          </div>
+          <button id="roi-run" class="primary-btn">Run ROI narrative</button>
+          <p class="microcopy">In a real deployment, this could pull actual volume, failure rates, and channel mix from Cashfree data to build board-ready business cases.</p>
+        </section>
+
+        <section class="panel panel-output">
+          <div id="roi-output" class="detail-root">
+            <!-- Filled by JS -->
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>Concept created to show how I think as a Product Marketing Manager for Cashfree&apos;s Collections suite. All numbers &amp; examples are illustrative only.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
